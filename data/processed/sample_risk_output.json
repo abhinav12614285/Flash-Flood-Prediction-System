@@ -1,0 +1,670 @@
+{
+  "district": "Chamoli, Uttarakhand",
+  "generated_at": "2026-12-29T06:00:00Z",
+  "forecast_window_hours": 12,
+  "model_type": "dummy",
+  "is_dummy_data": true,
+  "simulated_sensors_used": false,
+  "villages": [
+    {
+      "id": "CHM001",
+      "name": "Mana",
+      "location": {
+        "lat": 30.7719,
+        "lon": 79.4953
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM002",
+      "name": "Badrinath",
+      "location": {
+        "lat": 30.744,
+        "lon": 79.493
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM003",
+      "name": "Hanuman Chatti",
+      "location": {
+        "lat": 30.6948,
+        "lon": 79.5141
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM004",
+      "name": "Bhyundar",
+      "location": {
+        "lat": 30.6781,
+        "lon": 79.5919
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM005",
+      "name": "Lambagad",
+      "location": {
+        "lat": 30.6541,
+        "lon": 79.5166
+      },
+      "risk_level": "Orange",
+      "score": 69.0,
+      "top_reasons": [
+        "DUMMY DATA: Heavy 24h rain forecast",
+        "Known landslide-prone slope"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM006",
+      "name": "Pandukeshwar",
+      "location": {
+        "lat": 30.634,
+        "lon": 79.5473
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM007",
+      "name": "Govindghat",
+      "location": {
+        "lat": 30.6185,
+        "lon": 79.5617
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM008",
+      "name": "Vishnuprayag",
+      "location": {
+        "lat": 30.5625,
+        "lon": 79.5753
+      },
+      "risk_level": "Orange",
+      "score": 56.0,
+      "top_reasons": [
+        "DUMMY DATA: High tributary runoff forecast",
+        "River confluence location"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM009",
+      "name": "Marwari",
+      "location": {
+        "lat": 30.5635,
+        "lon": 79.5531
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM010",
+      "name": "Joshimath",
+      "location": {
+        "lat": 30.5505,
+        "lon": 79.566
+      },
+      "risk_level": "Orange",
+      "score": 58.0,
+      "top_reasons": [
+        "DUMMY DATA: Rising 24h rainfall",
+        "Steep slope and subsidence sensitivity"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM011",
+      "name": "Auli",
+      "location": {
+        "lat": 30.5289,
+        "lon": 79.5703
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM012",
+      "name": "Urgam",
+      "location": {
+        "lat": 30.5401,
+        "lon": 79.4566
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM013",
+      "name": "Helang",
+      "location": {
+        "lat": 30.5238,
+        "lon": 79.4934
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM014",
+      "name": "Tapovan",
+      "location": {
+        "lat": 30.4885,
+        "lon": 79.6253
+      },
+      "risk_level": "Red",
+      "score": 76.5,
+      "top_reasons": [
+        "DUMMY DATA: Simulated heavy 3h rain",
+        "Downstream of Raini confluence",
+        "Saturated soil moisture"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM015",
+      "name": "Raini",
+      "location": {
+        "lat": 30.486,
+        "lon": 79.693
+      },
+      "risk_level": "Red",
+      "score": 82.0,
+      "top_reasons": [
+        "DUMMY DATA: Simulated extreme 3h rain",
+        "Rishiganga-Dhauliganga confluence",
+        "Steep valley slope"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM016",
+      "name": "Lata",
+      "location": {
+        "lat": 30.4947,
+        "lon": 79.7138
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM017",
+      "name": "Tolma",
+      "location": {
+        "lat": 30.5239,
+        "lon": 79.7522
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM018",
+      "name": "Suraithota",
+      "location": {
+        "lat": 30.53,
+        "lon": 79.746
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM019",
+      "name": "Jhelum",
+      "location": {
+        "lat": 30.56,
+        "lon": 79.73
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM020",
+      "name": "Juma",
+      "location": {
+        "lat": 30.6,
+        "lon": 79.8
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM021",
+      "name": "Malari",
+      "location": {
+        "lat": 30.685,
+        "lon": 79.889
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM022",
+      "name": "Langsi",
+      "location": {
+        "lat": 30.4899,
+        "lon": 79.4845
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM023",
+      "name": "Tangni",
+      "location": {
+        "lat": 30.4715,
+        "lon": 79.4585
+      },
+      "risk_level": "Orange",
+      "score": 64.0,
+      "top_reasons": [
+        "DUMMY DATA: Heavy 24h rain",
+        "Active Tangni debris-flow zone"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM024",
+      "name": "Pakhi",
+      "location": {
+        "lat": 30.4598,
+        "lon": 79.4573
+      },
+      "risk_level": "Orange",
+      "score": 61.5,
+      "top_reasons": [
+        "DUMMY DATA: Moderate-heavy rain on wet soil",
+        "Active Pakhi landslide corridor"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM025",
+      "name": "Pipalkoti",
+      "location": {
+        "lat": 30.4335,
+        "lon": 79.4303
+      },
+      "risk_level": "Yellow",
+      "score": 31.0,
+      "top_reasons": [
+        "DUMMY DATA: Light rain with moderate soil moisture"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM026",
+      "name": "Chinka",
+      "location": {
+        "lat": 30.4287,
+        "lon": 79.3628
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM027",
+      "name": "Birahi",
+      "location": {
+        "lat": 30.4084,
+        "lon": 79.3904
+      },
+      "risk_level": "Yellow",
+      "score": 38.0,
+      "top_reasons": [
+        "DUMMY DATA: Light-moderate 24h rain",
+        "Narrow tributary valley"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM028",
+      "name": "Gopeshwar",
+      "location": {
+        "lat": 30.42,
+        "lon": 79.33
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM029",
+      "name": "Chamoli",
+      "location": {
+        "lat": 30.4041,
+        "lon": 79.3318
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM030",
+      "name": "Maithana",
+      "location": {
+        "lat": 30.3637,
+        "lon": 79.3157
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM031",
+      "name": "Nandaprayag",
+      "location": {
+        "lat": 30.332,
+        "lon": 79.3205
+      },
+      "risk_level": "Yellow",
+      "score": 45.5,
+      "top_reasons": [
+        "DUMMY DATA: Moderate rain forecast",
+        "Alaknanda-Nandakini confluence"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM032",
+      "name": "Ghat (Nandanagar)",
+      "location": {
+        "lat": 30.2554,
+        "lon": 79.4472
+      },
+      "risk_level": "Yellow",
+      "score": 34.5,
+      "top_reasons": [
+        "DUMMY DATA: Forecast showers in Nandakini valley"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM033",
+      "name": "Sutol",
+      "location": {
+        "lat": 30.2718,
+        "lon": 79.6197
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM034",
+      "name": "Pokhari",
+      "location": {
+        "lat": 30.3442,
+        "lon": 79.1991
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM035",
+      "name": "Gauchar",
+      "location": {
+        "lat": 30.28,
+        "lon": 79.15
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM036",
+      "name": "Karnaprayag",
+      "location": {
+        "lat": 30.259,
+        "lon": 79.218
+      },
+      "risk_level": "Yellow",
+      "score": 42.0,
+      "top_reasons": [
+        "DUMMY DATA: Moderate rain forecast",
+        "Alaknanda-Pindar confluence"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM037",
+      "name": "Nauti",
+      "location": {
+        "lat": 30.2051,
+        "lon": 79.1993
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM038",
+      "name": "Kulsari",
+      "location": {
+        "lat": 30.0902,
+        "lon": 79.4564
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM039",
+      "name": "Tharali",
+      "location": {
+        "lat": 30.0708,
+        "lon": 79.5027
+      },
+      "risk_level": "Yellow",
+      "score": 49.0,
+      "top_reasons": [
+        "DUMMY DATA: Steady rainfall over Pindar valley",
+        "Moderate soil moisture"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM040",
+      "name": "Dewal",
+      "location": {
+        "lat": 30.0611,
+        "lon": 79.5772
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM041",
+      "name": "Mundoli",
+      "location": {
+        "lat": 30.131,
+        "lon": 79.614
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM042",
+      "name": "Wan",
+      "location": {
+        "lat": 30.201,
+        "lon": 79.621
+      },
+      "risk_level": "Green",
+      "score": 22.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM043",
+      "name": "Gwaldam",
+      "location": {
+        "lat": 30.02,
+        "lon": 79.57
+      },
+      "risk_level": "Green",
+      "score": 8.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    },
+    {
+      "id": "CHM044",
+      "name": "Gairsain",
+      "location": {
+        "lat": 30.0725,
+        "lon": 79.2856
+      },
+      "risk_level": "Green",
+      "score": 15.0,
+      "top_reasons": [
+        "DUMMY DATA: Low simulated rainfall",
+        "Baseline watch only"
+      ],
+      "time_of_forecast": "2026-12-29T06:00:00Z"
+    }
+  ]
+}

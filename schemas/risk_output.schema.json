@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/flash-flood-prediction/risk_output.schema.json",
+  "title": "VillageRiskForecastPayload",
+  "description": "Agreed Week 1 data contract between Member A (data & model) and Member B (backend, dashboard & alerts) for SIH PS 26192.",
+  "type": "object",
+  "required": [
+    "district",
+    "generated_at",
+    "forecast_window_hours",
+    "model_type",
+    "is_dummy_data",
+    "villages"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "district": {
+      "type": "string",
+      "const": "Chamoli, Uttarakhand"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "UTC ISO-8601 timestamp when this payload was generated."
+    },
+    "forecast_window_hours": {
+      "type": "integer",
+      "minimum": 6,
+      "maximum": 24,
+      "description": "Forecast horizon covered by these risk scores (6 to 24 hours)."
+    },
+    "model_type": {
+      "type": "string",
+      "enum": ["dummy", "rule_based", "ml_rf", "ml_xgboost", "hybrid"]
+    },
+    "is_dummy_data": {
+      "type": "boolean",
+      "description": "True only for Week 1/2 mock payloads before real risk scores are connected."
+    },
+    "simulated_sensors_used": {
+      "type": "boolean",
+      "default": false,
+      "description": "True when simulated IoT readings are blended into the forecast."
+    },
+    "villages": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 50,
+      "items": {
+        "$ref": "#/$defs/villageRisk"
+      }
+    }
+  },
+  "$defs": {
+    "villageRisk": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "location",
+        "risk_level",
+        "score",
+        "top_reasons",
+        "time_of_forecast"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^CHM[0-9]{3}$",
+          "description": "Stable unique village identifier from data/processed/villages.csv."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "object",
+          "required": ["lat", "lon"],
+          "additionalProperties": false,
+          "properties": {
+            "lat": {
+              "type": "number",
+              "minimum": 29.9,
+              "maximum": 31.1
+            },
+            "lon": {
+              "type": "number",
+              "minimum": 79.0,
+              "maximum": 80.1
+            }
+          }
+        },
+        "risk_level": {
+          "type": "string",
+          "enum": ["Green", "Yellow", "Orange", "Red"]
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Normalized risk score (0 = minimal risk, 100 = extreme risk)."
+        },
+        "top_reasons": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          },
+          "description": "Plain-language explanations of why this risk level was assigned."
+        },
+        "time_of_forecast": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC ISO-8601 timestamp for the forecast hour."
+        }
+      }
+    }
+  }
+}

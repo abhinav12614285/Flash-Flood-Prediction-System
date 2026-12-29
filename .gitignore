@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large raw rasters & local caches
+data/raw/*.tif
+data/raw/*.tiff
+data/raw/*.nc
+data/raw/*.hdf5
+*.pkl
+*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
