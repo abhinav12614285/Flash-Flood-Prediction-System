@@ -1,0 +1,45 @@
+id,name,block_tehsil,river_valley,latitude,longitude,srtm_30m_elevation_m,openmeteo_grid_elevation_m,dem_minus_model_grid_m
+CHM001,Mana,Joshimath,Alaknanda,30.7719,79.4953,3195,3181.0,14.0
+CHM002,Badrinath,Joshimath,Alaknanda,30.744,79.493,3114,3112.0,2.0
+CHM003,Hanuman Chatti,Joshimath,Alaknanda,30.6948,79.5141,2540,2512.0,28.0
+CHM004,Bhyundar,Joshimath,Pushpawati-Laxmanganga,30.6781,79.5919,2591,2626.0,-35.0
+CHM005,Lambagad,Joshimath,Alaknanda,30.6541,79.5166,2213,2252.0,-39.0
+CHM006,Pandukeshwar,Joshimath,Alaknanda,30.634,79.5473,1907,1926.0,-19.0
+CHM007,Govindghat,Joshimath,Alaknanda,30.6185,79.5617,1799,1809.0,-10.0
+CHM008,Vishnuprayag,Joshimath,Alaknanda-Dhauliganga,30.5625,79.5753,1436,1469.0,-33.0
+CHM009,Marwari,Joshimath,Alaknanda,30.5635,79.5531,1565,1544.0,21.0
+CHM010,Joshimath,Joshimath,Alaknanda-Dhauliganga,30.5505,79.566,2045,2041.0,4.0
+CHM011,Auli,Joshimath,Alaknanda,30.5289,79.5703,2686,2712.0,-26.0
+CHM012,Urgam,Joshimath,Kalpganga-Alaknanda,30.5401,79.4566,2008,2017.0,-9.0
+CHM013,Helang,Joshimath,Alaknanda,30.5238,79.4934,1618,1697.0,-79.0
+CHM014,Tapovan,Joshimath,Dhauliganga,30.4885,79.6253,2034,2026.0,8.0
+CHM015,Raini,Joshimath,Rishiganga-Dhauliganga,30.486,79.693,1953,1952.0,1.0
+CHM016,Lata,Joshimath,Dhauliganga,30.4947,79.7138,2362,2335.0,27.0
+CHM017,Tolma,Joshimath,Dhauliganga,30.5239,79.7522,2604,2610.0,-6.0
+CHM018,Suraithota,Joshimath,Dhauliganga,30.53,79.746,2282,2319.0,-37.0
+CHM019,Jhelum,Joshimath,Dhauliganga,30.56,79.73,3845,3831.0,14.0
+CHM020,Juma,Joshimath,Dhauliganga,30.6,79.8,2612,2698.0,-86.0
+CHM021,Malari,Joshimath,Dhauliganga,30.685,79.889,3026,2997.0,29.0
+CHM022,Langsi,Joshimath,Alaknanda,30.4899,79.4845,1524,1514.0,10.0
+CHM023,Tangni,Chamoli,Alaknanda,30.4715,79.4585,1466,1459.0,7.0
+CHM024,Pakhi,Joshimath,Alaknanda,30.4598,79.4573,1964,1959.0,5.0
+CHM025,Pipalkoti,Chamoli,Alaknanda,30.4335,79.4303,1326,1346.0,-20.0
+CHM026,Chinka,Chamoli,Alaknanda,30.4287,79.3628,1344,1353.0,-9.0
+CHM027,Birahi,Chamoli,Birahi Ganga,30.4084,79.3904,1079,1103.0,-24.0
+CHM028,Gopeshwar,Chamoli,Alaknanda,30.42,79.33,1453,1478.0,-25.0
+CHM029,Chamoli,Chamoli,Alaknanda,30.4041,79.3318,1072,1081.0,-9.0
+CHM030,Maithana,Chamoli,Alaknanda,30.3637,79.3157,968,967.0,1.0
+CHM031,Nandaprayag,Chamoli,Alaknanda-Nandakini,30.332,79.3205,919,922.0,-3.0
+CHM032,Ghat (Nandanagar),Nandanagar,Nandakini,30.2554,79.4472,1321,1337.0,-16.0
+CHM033,Sutol,Nandanagar,Nandakini,30.2718,79.6197,2250,2244.0,6.0
+CHM034,Pokhari,Pokhari,Alaknanda Tributary,30.3442,79.1991,1834,1803.0,31.0
+CHM035,Gauchar,Karnaprayag,Alaknanda,30.28,79.15,1040,1027.0,13.0
+CHM036,Karnaprayag,Karnaprayag,Alaknanda-Pindar,30.259,79.218,765,806.0,-41.0
+CHM037,Nauti,Karnaprayag,Pindar,30.2051,79.1993,1716,1745.0,-29.0
+CHM038,Kulsari,Tharali,Pindar,30.0902,79.4564,1139,1137.0,2.0
+CHM039,Tharali,Tharali,Pindar,30.0708,79.5027,1200,1206.0,-6.0
+CHM040,Dewal,Dewal,Pindar,30.0611,79.5772,1469,1498.0,-29.0
+CHM041,Mundoli,Dewal,Pindar Tributary,30.131,79.614,2394,2391.0,3.0
+CHM042,Wan,Dewal,Pindar-Kailganga,30.201,79.621,2386,2394.0,-8.0
+CHM043,Gwaldam,Tharali,Pindar-Gomati Divide,30.02,79.57,1460,1464.0,-4.0
+CHM044,Gairsain,Gairsain,Ramganga,30.0725,79.2856,1727,1764.0,-37.0

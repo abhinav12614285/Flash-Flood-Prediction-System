@@ -1,0 +1,45 @@
+id,name,block_tehsil,river_valley,settlement_type,latitude,longitude,notes
+CHM001,Mana,Joshimath,Alaknanda,village,30.7719,79.4953,Uppermost inhabited village near Badrinath
+CHM002,Badrinath,Joshimath,Alaknanda,town,30.7440,79.4930,High-altitude pilgrim town on Alaknanda
+CHM003,Hanuman Chatti,Joshimath,Alaknanda,settlement,30.6948,79.5141,Highway stopover along Alaknanda corridor
+CHM004,Bhyundar,Joshimath,Pushpawati-Laxmanganga,village,30.6781,79.5919,Valley of Flowers / Hemkund route village
+CHM005,Lambagad,Joshimath,Alaknanda,settlement,30.6541,79.5166,Known landslide-prone highway locality
+CHM006,Pandukeshwar,Joshimath,Alaknanda,village,30.6340,79.5473,Year-round settlement on Alaknanda valley
+CHM007,Govindghat,Joshimath,Alaknanda,settlement,30.6185,79.5617,Confluence gateway to Hemkund Sahib
+CHM008,Vishnuprayag,Joshimath,Alaknanda-Dhauliganga,settlement,30.5625,79.5753,Confluence of Alaknanda and Dhauliganga
+CHM009,Marwari,Joshimath,Alaknanda,settlement,30.5635,79.5531,Joshimath ward near river corridor
+CHM010,Joshimath,Joshimath,Alaknanda-Dhauliganga,town,30.5505,79.5660,Tehsil HQ; subsidence and slope-hazard zone
+CHM011,Auli,Joshimath,Alaknanda,settlement,30.5289,79.5703,High slope settlement above Joshimath
+CHM012,Urgam,Joshimath,Kalpganga-Alaknanda,village,30.5401,79.4566,Urgam valley village
+CHM013,Helang,Joshimath,Alaknanda,village,30.5238,79.4934,Roadside transit village downstream of Joshimath
+CHM014,Tapovan,Joshimath,Dhauliganga,village,30.4885,79.6253,2021 Dhauliganga flood-affected area
+CHM015,Raini,Joshimath,Rishiganga-Dhauliganga,village,30.4860,79.6930,Rishiganga-Dhauliganga confluence; 2021 flood zone
+CHM016,Lata,Joshimath,Dhauliganga,village,30.4947,79.7138,Upper Dhauliganga village near Raini
+CHM017,Tolma,Joshimath,Dhauliganga,village,30.5239,79.7522,Dhauliganga valley village
+CHM018,Suraithota,Joshimath,Dhauliganga,village,30.5300,79.7460,Dhauliganga corridor settlement
+CHM019,Jhelum,Joshimath,Dhauliganga,village,30.5600,79.7300,Upper Dhauliganga valley village
+CHM020,Juma,Joshimath,Dhauliganga,village,30.6000,79.8000,Upper Dhauliganga valley village
+CHM021,Malari,Joshimath,Dhauliganga,village,30.6850,79.8890,High-altitude village on Dhauliganga
+CHM022,Langsi,Joshimath,Alaknanda,village,30.4899,79.4845,NH corridor village below Helang
+CHM023,Tangni,Chamoli,Alaknanda,village,30.4715,79.4585,Known Tangni landslide / debris-flow zone
+CHM024,Pakhi,Joshimath,Alaknanda,village,30.4598,79.4573,Active landslide zone near Tangni
+CHM025,Pipalkoti,Chamoli,Alaknanda,town,30.4335,79.4303,Major Alaknanda corridor town
+CHM026,Chinka,Chamoli,Alaknanda,village,30.4287,79.3628,Alaknanda valley village
+CHM027,Birahi,Chamoli,Birahi Ganga,village,30.4084,79.3904,Birahi Ganga confluence valley
+CHM028,Gopeshwar,Chamoli,Alaknanda,town,30.4200,79.3300,Chamoli district HQ
+CHM029,Chamoli,Chamoli,Alaknanda,town,30.4041,79.3318,Riverside town along Alaknanda
+CHM030,Maithana,Chamoli,Alaknanda,village,30.3637,79.3157,Riverside village downstream of Chamoli
+CHM031,Nandaprayag,Chamoli,Alaknanda-Nandakini,town,30.3320,79.3205,Confluence of Alaknanda and Nandakini
+CHM032,Ghat (Nandanagar),Nandanagar,Nandakini,town,30.2554,79.4472,Block HQ in Nandakini valley
+CHM033,Sutol,Nandanagar,Nandakini,village,30.2718,79.6197,Remote upper Nandakini valley village
+CHM034,Pokhari,Pokhari,Alaknanda Tributary,town,30.3442,79.1991,Block HQ on hill ridge/tributary
+CHM035,Gauchar,Karnaprayag,Alaknanda,town,30.2800,79.1500,Flat river-terrace town on Alaknanda
+CHM036,Karnaprayag,Karnaprayag,Alaknanda-Pindar,town,30.2590,79.2180,Confluence of Alaknanda and Pindar
+CHM037,Nauti,Karnaprayag,Pindar,village,30.2051,79.1993,Hill village south of Karnaprayag
+CHM038,Kulsari,Tharali,Pindar,village,30.0902,79.4564,Pindar river valley village
+CHM039,Tharali,Tharali,Pindar,town,30.0708,79.5027,Tehsil/block HQ on Pindar river
+CHM040,Dewal,Dewal,Pindar,village,30.0611,79.5772,Block HQ in eastern Pindar valley
+CHM041,Mundoli,Dewal,Pindar Tributary,village,30.1310,79.6140,Upper Pindar valley trekking village
+CHM042,Wan,Dewal,Pindar-Kailganga,village,30.2010,79.6210,Remote upper Pindar tributary village
+CHM043,Gwaldam,Tharali,Pindar-Gomati Divide,town,30.0200,79.5700,Southern Chamoli border ridge settlement
+CHM044,Gairsain,Gairsain,Ramganga,town,30.0725,79.2856,Summer capital town in Ramganga catchment
