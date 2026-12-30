@@ -1,0 +1,71 @@
+{
+  "source": "Open-Meteo Historical Weather API (ERA5/ERA5-Land reanalysis)",
+  "url": "https://archive-api.open-meteo.com/v1/archive",
+  "attribution": "Weather data by Open-Meteo.com (CC BY 4.0, free non-commercial use under 10,000 calls/day)",
+  "downloaded_at_utc": "2026-12-30T06:24:36Z",
+  "note": "Saved locally as offline demo replay fallback. Weather-model reanalysis, not gauge readings.",
+  "events": [
+    {
+      "slug": "chamoli_2021_10_extreme_rain",
+      "title": "October 2021 Uttarakhand Extreme Rainfall Event",
+      "start_date": "2021-10-13",
+      "end_date": "2021-10-20",
+      "peak_date_expected": "2021-10-18",
+      "notes": "Includes 5 antecedent days before the extreme Oct 18, 2021 rain spike across Chamoli.",
+      "file": "chamoli_2021_10_extreme_rain_hourly.csv",
+      "rows": 8448,
+      "village_count": 44,
+      "time_start_utc": "2021-10-13T00:00:00Z",
+      "time_end_utc": "2021-10-20T23:00:00Z",
+      "hourly_units": {
+        "time": "iso8601",
+        "precipitation": "mm",
+        "rain": "mm",
+        "snowfall": "cm",
+        "soil_moisture_0_to_7cm": "m\u00b3/m\u00b3",
+        "soil_moisture_7_to_28cm": "m\u00b3/m\u00b3",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%"
+      },
+      "peak_daily_precip_mm": 176.4,
+      "peak_daily_village": "CHM040 (Dewal)",
+      "peak_daily_date_utc": "2021-10-18",
+      "peak_hourly_precip_mm": 19.8,
+      "peak_hourly_village": "CHM040 (Dewal)",
+      "peak_hourly_time_utc": "2021-10-18T15:00:00Z",
+      "null_soil_moisture_0_7cm": 0,
+      "null_precipitation": 0
+    },
+    {
+      "slug": "chamoli_2023_08_monsoon",
+      "title": "August 2023 Chamoli Heavy Monsoon Event",
+      "start_date": "2023-08-07",
+      "end_date": "2023-08-16",
+      "peak_date_expected": "2023-08-13",
+      "notes": "Includes 6 antecedent days before the Aug 12-13, 2023 heavy monsoon rainfall.",
+      "file": "chamoli_2023_08_monsoon_hourly.csv",
+      "rows": 10560,
+      "village_count": 44,
+      "time_start_utc": "2023-08-07T00:00:00Z",
+      "time_end_utc": "2023-08-16T23:00:00Z",
+      "hourly_units": {
+        "time": "iso8601",
+        "precipitation": "mm",
+        "rain": "mm",
+        "snowfall": "cm",
+        "soil_moisture_0_to_7cm": "m\u00b3/m\u00b3",
+        "soil_moisture_7_to_28cm": "m\u00b3/m\u00b3",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%"
+      },
+      "peak_daily_precip_mm": 275.1,
+      "peak_daily_village": "CHM035 (Gauchar)",
+      "peak_daily_date_utc": "2023-08-13",
+      "peak_hourly_precip_mm": 38.7,
+      "peak_hourly_village": "CHM035 (Gauchar)",
+      "peak_hourly_time_utc": "2023-08-14T00:00:00Z",
+      "null_soil_moisture_0_7cm": 0,
+      "null_precipitation": 0
+    }
+  ]
+}

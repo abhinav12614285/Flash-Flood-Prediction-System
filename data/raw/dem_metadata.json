@@ -1,0 +1,38 @@
+{
+  "source": "SRTMGL1 1 arc-second (~30 m) via AWS Open Data Terrain Tiles (Skadi)",
+  "source_url_pattern": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/<LAT>/<TILE>.hgt.gz",
+  "tiles": [
+    "N30E079",
+    "N29E079"
+  ],
+  "output_file": "data/raw/chamoli_dem_30m.tif",
+  "output_size_mb": 12.63,
+  "downloaded_at_utc": "2026-12-30T06:25:47Z",
+  "crs": "EPSG:4326",
+  "crop_bbox": {
+    "west": 79.0,
+    "south": 29.85,
+    "east": 80.0,
+    "north": 30.95
+  },
+  "width_px": 3600,
+  "height_px": 3960,
+  "total_pixels": 14256000,
+  "resolution_deg": {
+    "x": 0.00027778,
+    "y": 0.00027778
+  },
+  "approx_resolution_m_at_30_4N": {
+    "east_west_m": 26.67,
+    "north_south_m": 30.87
+  },
+  "nodata_value": -32768,
+  "void_pixels": 0,
+  "void_percent": 0.0,
+  "elevation_stats_m": {
+    "min": 620,
+    "max": 7801,
+    "mean": 3227.4
+  },
+  "git_note": "GeoTIFF is ignored by .gitignore (data/raw/*.tif). Re-run src/download_elevation.py to recreate locally."
+}
