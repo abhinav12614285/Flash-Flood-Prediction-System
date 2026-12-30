@@ -1,0 +1,395 @@
+[
+  {
+    "id": "CH-001",
+    "name": "Joshimath",
+    "lat": 30.556,
+    "lon": 79.564,
+    "score": 87,
+    "risk_level": "Red",
+    "top_reasons": [
+      "Heavy forecast rainfall",
+      "Steep nearby slopes",
+      "Wet soil conditions"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 117,
+    "soil_moisture": 77,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-002",
+    "name": "Tapovan",
+    "lat": 30.503,
+    "lon": 79.637,
+    "score": 78,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 105,
+    "soil_moisture": 71,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-003",
+    "name": "Raini",
+    "lat": 30.487,
+    "lon": 79.632,
+    "score": 91,
+    "risk_level": "Red",
+    "top_reasons": [
+      "Heavy forecast rainfall",
+      "Steep nearby slopes",
+      "Wet soil conditions"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 123,
+    "soil_moisture": 79,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-004",
+    "name": "Pandukeshwar",
+    "lat": 30.627,
+    "lon": 79.585,
+    "score": 73,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 99,
+    "soil_moisture": 67,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-005",
+    "name": "Ghat",
+    "lat": 30.438,
+    "lon": 79.475,
+    "score": 65,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 88,
+    "soil_moisture": 62,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-006",
+    "name": "Nandprayag",
+    "lat": 30.332,
+    "lon": 79.327,
+    "score": 68,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 92,
+    "soil_moisture": 64,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-007",
+    "name": "Chamoli",
+    "lat": 30.402,
+    "lon": 79.32,
+    "score": 53,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 72,
+    "soil_moisture": 54,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-008",
+    "name": "Gopeshwar",
+    "lat": 30.402,
+    "lon": 79.326,
+    "score": 42,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 57,
+    "soil_moisture": 47,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-009",
+    "name": "Karnaprayag",
+    "lat": 30.258,
+    "lon": 79.217,
+    "score": 61,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 82,
+    "soil_moisture": 60,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-010",
+    "name": "Pipalkoti",
+    "lat": 30.431,
+    "lon": 79.407,
+    "score": 56,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 76,
+    "soil_moisture": 56,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-011",
+    "name": "Tharali",
+    "lat": 30.15,
+    "lon": 79.57,
+    "score": 49,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 66,
+    "soil_moisture": 52,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-012",
+    "name": "Deval",
+    "lat": 30.14,
+    "lon": 79.72,
+    "score": 38,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 51,
+    "soil_moisture": 45,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-013",
+    "name": "Gauchar",
+    "lat": 30.29,
+    "lon": 79.12,
+    "score": 32,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 43,
+    "soil_moisture": 41,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-014",
+    "name": "Pokhari",
+    "lat": 30.3,
+    "lon": 79.32,
+    "score": 27,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 36,
+    "soil_moisture": 38,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-015",
+    "name": "Dewal",
+    "lat": 30.2,
+    "lon": 79.64,
+    "score": 44,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 59,
+    "soil_moisture": 49,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-016",
+    "name": "Dasholi",
+    "lat": 30.37,
+    "lon": 79.43,
+    "score": 36,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 49,
+    "soil_moisture": 43,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-017",
+    "name": "Mandol",
+    "lat": 30.46,
+    "lon": 79.28,
+    "score": 24,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 32,
+    "soil_moisture": 36,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-018",
+    "name": "Birahi",
+    "lat": 30.46,
+    "lon": 79.46,
+    "score": 71,
+    "risk_level": "Orange",
+    "top_reasons": [
+      "Elevated forecast rainfall",
+      "Nearby drainage channels",
+      "Moderate soil saturation"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 96,
+    "soil_moisture": 66,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-019",
+    "name": "Sutol",
+    "lat": 30.4,
+    "lon": 79.57,
+    "score": 82,
+    "risk_level": "Red",
+    "top_reasons": [
+      "Heavy forecast rainfall",
+      "Steep nearby slopes",
+      "Wet soil conditions"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 111,
+    "soil_moisture": 73,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-020",
+    "name": "Lata",
+    "lat": 30.51,
+    "lon": 79.53,
+    "score": 58,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 78,
+    "soil_moisture": 58,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-021",
+    "name": "Auli",
+    "lat": 30.53,
+    "lon": 79.57,
+    "score": 39,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 53,
+    "soil_moisture": 45,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-022",
+    "name": "Urgaon",
+    "lat": 30.36,
+    "lon": 79.22,
+    "score": 19,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 26,
+    "soil_moisture": 32,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-023",
+    "name": "Nijmula",
+    "lat": 30.45,
+    "lon": 79.37,
+    "score": 46,
+    "risk_level": "Yellow",
+    "top_reasons": [
+      "Recent rainfall",
+      "Moderate slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 62,
+    "soil_moisture": 50,
+    "source": "simulated"
+  },
+  {
+    "id": "CH-024",
+    "name": "Lohajung",
+    "lat": 30.18,
+    "lon": 79.76,
+    "score": 22,
+    "risk_level": "Green",
+    "top_reasons": [
+      "Low forecast rainfall",
+      "Lower slope susceptibility"
+    ],
+    "forecast_time": "2026-12-28T06:00:00Z",
+    "rainfall_mm": 30,
+    "soil_moisture": 34,
+    "source": "simulated"
+  }
+]
